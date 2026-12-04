@@ -55,6 +55,24 @@ const projects = [
     sourceCode: "https://github.com/lokesh0079/myntra-clone",
     status: "Completed",
   },
+{
+  id: 7,
+  title: "Dividend Tracker",
+  description:
+    "A web application to track dividend-paying stocks, monitor dividend income, and manage investment records through a simple and user-friendly interface.",
+  liveDemo: "https://dividend-tracker-iota.vercel.app/",
+  sourceCode: "https://github.com/lokesh0079/dividend-tracker",
+  status: "Completed",
+},
+{
+  id: 8,
+  title: "OrderGap",
+  description:
+    "A React-based order management application for small clothing businesses that converts customer conversations into structured orders, extracts product details, quantities, sizes, colors, prices, and delivery information, and identifies missing order details.",
+  liveDemo: "https://order-gap-psi.vercel.app/",
+  sourceCode: "https://github.com/lokesh0079/OrderGap",
+  status: "In Progress",
+},
 ];
 
 export default projects;

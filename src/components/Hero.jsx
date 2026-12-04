@@ -39,7 +39,7 @@ function Hero() {
           </a>
 
           <a
-            href="/portfolio/Lokesh_Gujrathi_React_Developer_Resume.pdf"
+            href="/Lokesh_Gujrathi_React_Developer_Resume.pdf"
             target="_blank"
             rel="noreferrer"
             className="btn btn-outline"
@@ -77,7 +77,7 @@ function Hero() {
 
       <div className="hero-image">
 
-     <img src="/portfolio/profile2.jpeg" alt="Lokesh Gujrathi" />
+     <img src="/profile2.jpeg" alt="Lokesh Gujrathi" />
 
       </div>
 
